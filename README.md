@@ -46,7 +46,7 @@ Você pede, em linguagem natural, *“monte o painel BSC do cliente X a partir d
 
 <p align="center"><img src="docs/img/10-celular.png" alt="Versão para celular" width="260"><br><sub>Layout responsivo para celular</sub></p>
 
-👉 Abra o exemplo completo: [`examples/exemplar-advogados/painel-exemplar.html`](examples/exemplar-advogados/painel-exemplar.html) (baixe e abra no navegador).
+### 👉 [Abrir o painel de exemplo ao vivo](https://professordyx.github.io/painel-bsc-stratws/examples/exemplar-advogados/painel-exemplar.html) · [versão em espanhol](https://professordyx.github.io/painel-bsc-stratws/examples/exemplar-advogados/painel-exemplar.html?lang=es)
 
 ## Como funciona
 
