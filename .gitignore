@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+node_modules/
+desk.png
+mob.png
+local.html
+teste.html
+painel.html
+.DS_Store

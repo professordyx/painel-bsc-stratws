@@ -1,0 +1,19 @@
+{
+ "TotalCount": 1,
+ "ProblemSolutions": [
+  {
+   "Id": "d9bdb20b-b6c7-51dd-87e5-8ad157ed15c6",
+   "Code": "6/2026",
+   "Name": "Criação da Política de Apoio ao Desenvolvimento de Pessoas e Plano de Ação",
+   "ManagementUnit": "Exemplar",
+   "Owner": "Daniel Rocha",
+   "OpenedAt": "2026-08-12T21:14:12.527+00:00",
+   "PlannedCompletionDate": "2026-12-31T00:00:00+00:00",
+   "CompletedAt": null,
+   "Classification": "Iniciativa Estratégica",
+   "Method": "FCAR",
+   "Origin": "Iniciativa estratégica",
+   "ResultArea": "4) Patrimônio Humano"
+  }
+ ]
+}
